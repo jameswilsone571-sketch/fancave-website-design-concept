@@ -9,7 +9,7 @@ export default function Hero() {
       <div className="absolute inset-0">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/hero.jpg"
+          src="/images/hero.jpeg"
           alt="Framed vintage football jersey and cricket memorabilia displayed on a charcoal wall with warm lighting"
           className="h-full w-full object-cover object-center"
           fetchPriority="high"
