@@ -21,7 +21,7 @@ export default function Framing() {
               <div className="relative aspect-[4/5] overflow-hidden bg-charcoal sm:aspect-[5/6]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/framing.jpg"
+                  src="/images/framing.jpeg"
                   alt="Natural oak timber frame samples, mat board and a vintage football jersey being mounted in a shadowbox"
                   loading="lazy"
                   className="h-full w-full object-cover"
