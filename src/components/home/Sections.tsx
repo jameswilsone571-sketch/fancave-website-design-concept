@@ -85,7 +85,7 @@ export function Nostalgia() {
       <div className="absolute inset-0">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/nostalgia.jpg"
+          src="/images/nostalgia.jpeg"
           alt="Archival black and white photograph of a packed grandstand at an old Australian cricket ground"
           loading="lazy"
           className="h-full w-full object-cover opacity-30"
