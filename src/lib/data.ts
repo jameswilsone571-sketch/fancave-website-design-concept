@@ -36,7 +36,7 @@ export const CATEGORIES: Category[] = [
     tagline: "Classic football displays",
     description: "Celebrate the unforgettable moments of Australian football.",
     cta: "Explore AFL",
-    image: "/images/cat-afl.jpg",
+    image: "/images/cat-afl.jpeg",
     sortOrder: 1,
   },
   {
@@ -46,7 +46,7 @@ export const CATEGORIES: Category[] = [
     tagline: "Pre-millennial history",
     description: "Discover the heritage and history of classic Victorian football.",
     cta: "Explore VFL",
-    image: "/images/cat-vfl.jpg",
+    image: "/images/cat-vfl.jpeg",
     sortOrder: 2,
   },
   {
@@ -56,7 +56,7 @@ export const CATEGORIES: Category[] = [
     tagline: "Bat, ball and baggy caps",
     description: "Relive the great moments of cricket through generations.",
     cta: "Explore Cricket",
-    image: "/images/cat-cricket.jpg",
+    image: "/images/cat-cricket.jpeg",
     sortOrder: 3,
   },
   {
@@ -66,7 +66,7 @@ export const CATEGORIES: Category[] = [
     tagline: "Timber frames, museum finish",
     description: "Give your favourite sporting memories a place to shine.",
     cta: "View Framed Pieces",
-    image: "/images/cat-framed.jpg",
+    image: "/images/cat-framed.jpeg",
     sortOrder: 4,
   },
   {
@@ -76,7 +76,7 @@ export const CATEGORIES: Category[] = [
     tagline: "Unique pieces with a past",
     description: "Discover unique pieces celebrating sporting history.",
     cta: "Explore Collectibles",
-    image: "/images/cat-collectibles.jpg",
+    image: "/images/cat-collectibles.jpeg",
     sortOrder: 5,
   },
   {
@@ -86,7 +86,7 @@ export const CATEGORIES: Category[] = [
     tagline: "Rugby, motorsport and more",
     description: "Because great sporting memories go beyond one game.",
     cta: "Discover More",
-    image: "/images/cat-other.jpg",
+    image: "/images/cat-other.jpeg",
     sortOrder: 6,
   },
 ];
@@ -100,8 +100,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "AFL Memorabilia",
     priceCents: 28900,
     compareAtCents: null,
-    image: "/images/cat-afl.jpg",
-    gallery: ["/images/cat-afl.jpg", "/images/cat-framed.jpg", "/images/hero.jpg"],
+    image: "/images/cat-afl.jpeg",
+    gallery: ["/images/cat-afl.jpeg", "/images/cat-framed.jpeg", "/images/hero.jpeg"],
     summary:
       "A heritage football jumper presented in a natural timber frame with a cream mat board.",
     description:
@@ -125,8 +125,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "Cricket Memorabilia",
     priceCents: 34500,
     compareAtCents: null,
-    image: "/images/cat-cricket.jpg",
-    gallery: ["/images/cat-cricket.jpg", "/images/hero.jpg", "/images/nostalgia.jpg"],
+    image: "/images/cat-cricket.jpeg",
+    gallery: ["/images/cat-cricket.jpeg", "/images/hero.jpeg", "/images/nostalgia.jpeg"],
     summary:
       "An aged willow bat, worn leather ball and cream jumper arranged as a single display.",
     description:
@@ -150,8 +150,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "VFL Heritage",
     priceCents: 18900,
     compareAtCents: 22500,
-    image: "/images/cat-vfl.jpg",
-    gallery: ["/images/cat-vfl.jpg", "/images/nostalgia.jpg", "/images/story.jpg"],
+    image: "/images/cat-vfl.jpeg",
+    gallery: ["/images/cat-vfl.jpeg", "/images/nostalgia.jpeg", "/images/story.jpeg"],
     summary:
       "An archival-style suburban ground photograph in a worn timber frame.",
     description:
@@ -175,8 +175,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "Framed Memorabilia",
     priceCents: 42500,
     compareAtCents: null,
-    image: "/images/hero.jpg",
-    gallery: ["/images/hero.jpg", "/images/cat-framed.jpg", "/images/framing.jpg"],
+    image: "/images/hero.jpeg",
+    gallery: ["/images/hero.jpeg", "/images/cat-framed.jpeg", "/images/framing.jpeg"],
     summary:
       "A full-length cricket bat mounted in a deep shadowbox with a warm timber profile.",
     description:
@@ -200,8 +200,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "VFL Heritage",
     priceCents: 14500,
     compareAtCents: null,
-    image: "/images/nostalgia.jpg",
-    gallery: ["/images/nostalgia.jpg", "/images/cat-vfl.jpg", "/images/story.jpg"],
+    image: "/images/nostalgia.jpeg",
+    gallery: ["/images/nostalgia.jpeg", "/images/cat-vfl.jpeg", "/images/story.jpeg"],
     summary:
       "A wide black and white photograph of a packed old grandstand on match day.",
     description:
@@ -225,8 +225,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "Sporting Collectibles",
     priceCents: 12900,
     compareAtCents: null,
-    image: "/images/cat-collectibles.jpg",
-    gallery: ["/images/cat-collectibles.jpg", "/images/story.jpg", "/images/cat-other.jpg"],
+    image: "/images/cat-collectibles.jpeg",
+    gallery: ["/images/cat-collectibles.jpeg", "/images/story.jpeg", "/images/cat-other.jpeg"],
     summary:
       "Medals, badges and an old leather football — a small museum for the shelf.",
     description:
@@ -250,8 +250,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "Framed Memorabilia",
     priceCents: 52000,
     compareAtCents: null,
-    image: "/images/cat-framed.jpg",
-    gallery: ["/images/cat-framed.jpg", "/images/framing.jpg", "/images/hero.jpg"],
+    image: "/images/cat-framed.jpeg",
+    gallery: ["/images/cat-framed.jpeg", "/images/framing.jpeg", "/images/hero.jpeg"],
     summary:
       "A deep timber shadowbox frame with mat board and glass, ready for your own piece.",
     description:
@@ -275,8 +275,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "Other Sporting Memories",
     priceCents: 39500,
     compareAtCents: null,
-    image: "/images/cat-other.jpg",
-    gallery: ["/images/cat-other.jpg", "/images/story.jpg", "/images/cat-framed.jpg"],
+    image: "/images/cat-other.jpeg",
+    gallery: ["/images/cat-other.jpeg", "/images/story.jpeg", "/images/cat-framed.jpeg"],
     summary:
       "An open-face retro helmet staged on a timber plinth for the shelf or office.",
     description:
@@ -300,8 +300,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "Cricket Memorabilia",
     priceCents: 17500,
     compareAtCents: null,
-    image: "/images/cat-cricket.jpg",
-    gallery: ["/images/cat-cricket.jpg", "/images/hero.jpg", "/images/framing.jpg"],
+    image: "/images/cat-cricket.jpeg",
+    gallery: ["/images/cat-cricket.jpeg", "/images/hero.jpeg", "/images/framing.jpeg"],
     summary:
       "A classic cricket cap presented in an acrylic-style box with a timber base.",
     description:
@@ -325,8 +325,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "Sporting Collectibles",
     priceCents: 9800,
     compareAtCents: 11500,
-    image: "/images/cat-collectibles.jpg",
-    gallery: ["/images/cat-collectibles.jpg", "/images/cat-afl.jpg", "/images/story.jpg"],
+    image: "/images/cat-collectibles.jpeg",
+    gallery: ["/images/cat-collectibles.jpeg", "/images/cat-afl.jpeg", "/images/story.jpeg"],
     summary:
       "An aged leather football presented on a simple timber stand.",
     description:
@@ -350,8 +350,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "Other Sporting Memories",
     priceCents: 16500,
     compareAtCents: null,
-    image: "/images/cat-other.jpg",
-    gallery: ["/images/cat-other.jpg", "/images/story.jpg", "/images/cat-framed.jpg"],
+    image: "/images/cat-other.jpeg",
+    gallery: ["/images/cat-other.jpeg", "/images/story.jpeg", "/images/cat-framed.jpeg"],
     summary:
       "A timber-framed display with a classic wooden racquet and press.",
     description:
@@ -375,8 +375,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "Sporting Collectibles",
     priceCents: 8500,
     compareAtCents: null,
-    image: "/images/cat-collectibles.jpg",
-    gallery: ["/images/cat-collectibles.jpg", "/images/cat-vfl.jpg", "/images/story.jpg"],
+    image: "/images/cat-collectibles.jpeg",
+    gallery: ["/images/cat-collectibles.jpeg", "/images/cat-vfl.jpeg", "/images/story.jpeg"],
     summary:
       "Enamel badges and brass medals arranged in a framed collection board.",
     description:
@@ -400,8 +400,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "VFL Heritage",
     priceCents: 12000,
     compareAtCents: null,
-    image: "/images/nostalgia.jpg",
-    gallery: ["/images/nostalgia.jpg", "/images/cat-vfl.jpg", "/images/story.jpg"],
+    image: "/images/nostalgia.jpeg",
+    gallery: ["/images/nostalgia.jpeg", "/images/cat-vfl.jpeg", "/images/story.jpeg"],
     summary:
       "A sepia archival print of an old suburban ground, framed in warm timber.",
     description:
@@ -425,8 +425,8 @@ export const PRODUCTS: Product[] = [
     categoryLabel: "Other Sporting Memories",
     priceCents: 14500,
     compareAtCents: null,
-    image: "/images/cat-other.jpg",
-    gallery: ["/images/cat-other.jpg", "/images/cat-collectibles.jpg", "/images/story.jpg"],
+    image: "/images/cat-other.jpeg",
+    gallery: ["/images/cat-other.jpeg", "/images/cat-collectibles.jpeg", "/images/story.jpeg"],
     summary:
       "A traditional leather rugby ball on a timber cradle stand.",
     description:
