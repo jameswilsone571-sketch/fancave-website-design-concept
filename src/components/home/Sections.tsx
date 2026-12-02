@@ -55,7 +55,7 @@ export function Story() {
           <div className="relative aspect-[4/5] overflow-hidden bg-charcoal sm:aspect-square lg:aspect-[4/5]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/story.jpg"
+              src=""
               alt="Interior of a warm heritage memorabilia shop with timber display cabinets, framed jerseys and cricket bats"
               loading="lazy"
               className="h-full w-full object-cover"
